@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".content.register.RegisterFragment"
+    android:orientation="vertical"
+    android:background="@color/color_primary_light">
+
+            <ScrollView
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="0.9">
+
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:paddingVertical="90dp"
+                    android:paddingHorizontal="45dp">
+
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginVertical="10dp"
+                        android:text="Username:"/>
+                    <EditText
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/signup_username_input"
+                        android:maxLines="1"
+                        android:inputType="text"
+                        android:padding="10dp"
+                        android:layout_marginBottom="15dp"
+                        android:background="@drawable/edit_text_background"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginVertical="10dp"
+                        android:text="E-mail::"/>
+                    <EditText
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/signup_email_input"
+                        android:maxLines="1"
+                        android:inputType="textEmailAddress"
+                        android:padding="10dp"
+                        android:layout_marginBottom="15dp"
+                        android:background="@drawable/edit_text_background"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginVertical="10dp"
+                        android:text="Full name:"/>
+                    <EditText
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/signup_name_input"
+                        android:maxLines="1"
+                        android:inputType="text"
+                        android:padding="10dp"
+                        android:layout_marginBottom="15dp"
+                        android:background="@drawable/edit_text_background"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginVertical="10dp"
+                        android:text="Password:"/>
+                    <EditText
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/signup_password_input"
+                        android:maxLines="1"
+                        android:inputType="textPassword"
+                        android:padding="10dp"
+                        android:layout_marginBottom="15dp"
+                        android:background="@drawable/edit_text_background"/>
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginVertical="10dp"
+                        android:text="Confirm password:"/>
+                    <EditText
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/signup_cpassword_input"
+                        android:maxLines="1"
+                        android:inputType="textPassword"
+                        android:padding="10dp"
+                        android:layout_marginBottom="15dp"
+                        android:background="@drawable/edit_text_background"/>
+
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/reg_pick_img"
+                        android:layout_gravity="center"
+                        android:text="pick image"/>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/text_color_light"
+                            android:id="@+id/reg_msg"
+                            android:textSize="16sp"
+                            android:text="Already have an account? "/>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/text_color_link"
+                            android:id="@+id/reg_login_tv"
+                            android:textSize="16sp"
+                            android:text="Log in"/>
+
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/hidd_tv"
+                        android:text=""
+                        android:visibility="invisible"/>
+
+                </LinearLayout>
+
+            </ScrollView>
+
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="0.1"
+                android:id="@+id/signup_btn"
+                android:layout_gravity="bottom"
+                android:textSize="22sp"
+                android:text="Sign up"
+                android:background="@drawable/login_btn_background"/>
+
+</LinearLayout>

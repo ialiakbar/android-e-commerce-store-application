@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".content.home.HomeFragment"
+    android:orientation="vertical"
+    android:id="@+id/home_fragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/color_primary"
+        android:padding="16dp"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:orientation="horizontal">
+
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="44dp">
+                <ImageView
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:id="@+id/search_icon"
+                    android:layout_marginRight="5dp"
+                    android:src="@drawable/ic_search_24"/>
+                <EditText
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:padding="8dp"
+                    android:id="@+id/search_box"
+                    android:maxLines="1"
+                    android:inputType="text"
+                    android:visibility="invisible"
+                    android:background="@drawable/edit_text_background"/>
+            </LinearLayout>
+
+        </LinearLayout>
+        <Spinner
+            android:id="@+id/home_spinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="8dp"
+            android:layout_marginVertical="10dp"
+            android:spinnerMode="dropdown"
+            android:background="@drawable/edit_text_background"
+            android:entries="@array/price_sort" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:id="@+id/rv_home"/>
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|right"
+        android:orientation="vertical">
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/floating_action_button2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|right"
+            android:layout_margin="16dp"
+            android:contentDescription="something"
+            app:backgroundTint="@color/login_btn_pressed"
+            app:srcCompat="@drawable/ic_baseline_refresh_24"/>
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/floating_action_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|right"
+            android:layout_margin="16dp"
+            android:contentDescription="something"
+            app:backgroundTint="@color/login_btn_pressed"
+            app:srcCompat="@android:drawable/ic_input_add"/>
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

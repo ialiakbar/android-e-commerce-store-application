@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingHorizontal="40dp"
+    android:paddingVertical="70dp"
+    android:background="@color/color_primary_light"
+    tools:context=".content.help.HelpFragment">
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/reset_username_et"
+        android:maxLines="1"
+        android:inputType="text"
+        android:layout_marginVertical="10dp"
+        android:padding="8dp"
+        android:hint="username"
+        android:background="@drawable/edit_text_background"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/reset_email_et"
+        android:maxLines="1"
+        android:inputType="text"
+        android:layout_marginVertical="10dp"
+        android:padding="8dp"
+        android:hint="email"
+        android:background="@drawable/edit_text_background"/>
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/reset_password_et"
+        android:maxLines="1"
+        android:inputType="textPassword"
+        android:layout_marginVertical="10dp"
+        android:padding="8dp"
+        android:hint="new password"
+        android:background="@drawable/edit_text_background"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:id="@+id/reset_msg"
+            android:text=""/>
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:id="@+id/backToLogin"
+            android:textColor="@color/text_color_link"
+            android:text="Back to Login"/>
+
+    </LinearLayout>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/reset_btn"
+        android:background="@drawable/login_btn_background"
+        android:layout_marginVertical="10dp"
+        android:text="Rest Password"
+        />
+
+
+</LinearLayout>

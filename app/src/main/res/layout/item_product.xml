@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="125dp"
+    android:elevation="8dp"
+    app:cardCornerRadius="5dp"
+    android:layout_marginVertical="8dp">
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="10dp"
+        android:id="@+id/item_keeper"
+        android:background="@color/color_primary_light">
+
+            <ImageView
+                android:id="@+id/product_imgv"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0.33" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_weight="0.6"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:paddingVertical="5dp"
+                android:paddingHorizontal="15dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/title_tv"
+                    android:layout_marginVertical="3dp"
+                    android:textSize="22sp"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="3dp"
+                    android:textSize="16sp"
+                    android:id="@+id/author_tv"/>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginVertical="3dp"
+                    android:textColor="@color/price_color"
+                    android:textSize="16sp"
+                    android:id="@+id/price_tv"/>
+
+        </LinearLayout>
+
+
+
+        <TextView
+            android:id="@+id/tvOptions"
+            android:layout_width="0dp"
+            android:layout_weight="0.07"
+            android:gravity="center"
+            android:layout_height="wrap_content"
+            android:layout_gravity="right|top"
+            android:visibility="invisible"
+            android:text="&#8942;"
+            android:textAppearance="?android:textAppearanceLarge" />
+
+
+    </LinearLayout>
+
+
+
+</androidx.cardview.widget.CardView>

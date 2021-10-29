@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".content.login.LoginFragment"
+    android:background="@color/color_primary_light">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginHorizontal="40dp"
+        android:layout_marginTop="120dp"
+        android:padding="5dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/loginLogoTv"
+            android:textSize="36sp"
+            android:text="@string/app_name"
+            android:layout_gravity="center"
+            android:layout_marginBottom="14dp"/>
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/login_username_input"
+            android:inputType="text"
+            android:hint="username"
+            android:maxLines="1"
+            android:background="@drawable/edit_text_background"
+            android:layout_marginVertical="5dp"
+            android:padding="10dp"/>
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/login_password_input"
+            android:maxLines="1"
+            android:inputType="textPassword"
+            android:background="@drawable/edit_text_background"
+            android:padding="10dp"
+            android:layout_marginVertical="5dp"
+            android:hint="password" />
+        <androidx.appcompat.widget.AppCompatButton
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/login_btn"
+            android:layout_gravity="center"
+            android:background="@drawable/login_btn_background"
+            android:layout_marginVertical="5dp"
+            android:text="Log in" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/err_tv"
+            android:layout_margin="3dp"
+            android:text=""
+            android:textColor="@android:color/holo_red_dark"/>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_margin="3dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Forgot your password? "
+                android:textColor="@color/text_color_light"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/getHep_tv"
+                android:text="Get help"
+                android:textColor="@color/text_color_link"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="-- OR --"
+            android:textSize="18sp"
+            android:layout_marginVertical="15dp"
+            android:layout_gravity="center"/>
+        <com.google.android.gms.common.SignInButton
+            android:id="@+id/signInBtn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center" />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/gSignIn_btn_err"
+            android:textColor="@android:color/holo_green_light"
+            android:gravity="center"
+            android:text=" "/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_centerHorizontal="true"
+        android:layout_alignParentBottom="true"
+        android:paddingVertical="15dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text_color_light"
+            android:text="Don't have an account? " />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/tv_signup"
+            android:textColor="@color/text_color_link"
+            android:text="Sign up" />
+    </LinearLayout>
+
+</RelativeLayout>

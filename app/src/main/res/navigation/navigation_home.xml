@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navigation_home"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="ir.aliakbar.store.content.home.HomeFragment"
+        android:label="@string/app_name"
+        tools:layout="@layout/fragment_home" >
+        <action
+            android:id="@+id/action_homeFragment_to_insertProductFragment"
+            app:destination="@id/insertProductFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_updateProductFragment"
+            app:destination="@id/updateProductFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_myProductsFragment"
+            app:destination="@id/myProductsFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_myProductsFragment2"
+            app:destination="@id/myProductsFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_statisticsFragment2"
+            app:destination="@id/statisticsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/updateProductFragment"
+        android:name="ir.aliakbar.store.content.updateProduct.UpdateProductFragment"
+        android:label="@string/app_name"
+        tools:layout="@layout/fragment_update_product" />
+    <fragment
+        android:id="@+id/insertProductFragment"
+        android:name="ir.aliakbar.store.content.insertProduct.InsertProductFragment"
+        android:label="@string/app_name"
+        tools:layout="@layout/fragment_insert_product" >
+        <action
+            android:id="@+id/action_insertProductFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/myProductsFragment"
+        android:name="ir.aliakbar.store.content.myProducts.MyProductsFragment"
+        android:label="@string/app_name"
+        tools:layout="@layout/fragment_my_products" />
+    <fragment
+        android:id="@+id/statisticsFragment"
+        android:name="ir.aliakbar.store.content.statistics.StatisticsFragment"
+        android:label="@string/app_name"
+        tools:layout="@layout/fragment_statistics" >
+        <action
+            android:id="@+id/action_statisticsFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+        <action
+            android:id="@+id/action_statisticsFragment_to_showUsersFragment"
+            app:destination="@id/showUsersFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/showUsersFragment"
+        android:name="ir.aliakbar.store.content.showUsers.ShowUsersFragment"
+        android:label="@string/app_name"
+        tools:layout="@layout/fragment_show_users" />
+</navigation>
